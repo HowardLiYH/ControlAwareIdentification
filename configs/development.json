@@ -1,0 +1,22 @@
+{
+  "version": "B2-development-v1", "status": "prospective execution specification under user B0-B2 authorization, not confirmatory preregistration",
+  "project": "B", "plant_seeds": [210101,210102,210103,210104], "couplings": [0.0,0.08,0.2],
+  "n":4,"m":2,"block_norm":0.65,"horizon":20,"resets":20,"steps":10,"noise_variance":0.01,
+  "goals":[[1,1,1,1],[4,1,1,1]],"R_diagonal":[1,1],"X0":"identity", "W":"known 0.01 identity; identical declared noise law available to learners",
+  "seed_domains":{"plant":0,"train":1,"heldout_development_prediction":2,"perturbation_directions":3},
+  "paired_tapes":"same action/reset/noise streams across coupling levels within each base plant; conditions correlated",
+  "ridge":0.01,"ridge_objective":"sum squared vector residuals / N + lambda squared parameter norm; no tuning grid",
+  "restriction":"two fixed 2x2 diagonal A blocks and full B; column-major parameter order; 16 vs 24 coefficients",
+  "arms":["B-Full","B-LS","B-Rollout","B-TaskAwareRef","B-DirectTeacher","B-Oracle"],
+  "rollout_horizon":3,"optimizer":"L-BFGS-B with analytic gradients, bounds [-2,2] for A and [-3,3] for B; retain initial point and best finite evaluation",
+  "rollout_cap":100,"direct_starts":["restricted ridge","masked full ridge"],"direct_calls_per_start":50,"optimizer_gtol":1e-7,"optimizer_ftol":1e-12,
+  "task_aware":"VaGraM Eq7 deterministic diagonal squared value gradients at observed successors; average over teacher finite-horizon P[1:H+1]; normalize mean weight to 1; same ridge; no RL/MBPO reproduction claim",
+  "geometry":"diagnostic only, no G_C projection fit; analytic Riccati derivatives; compare true and teacher Hessian spectra; 3 fixed restricted directions at eps 0.001,0.01,0.05,0.2; include signed true cost changes and first-order true gradient",
+  "geometry_eps":[0.001,0.01,0.05,0.2],"geometry_directions":3,
+  "external":{"simulator":"Gymnasium==1.2.3 Pendulum-v1","gravity":10.0,"reset_abs":[0.15,0.2],"train_seeds":[210301,210302,210303,210304],"train_resets":20,"train_steps":5,"actions":"iid uniform [-0.5,0.5]", "evaluation_seeds":[210401,210402,210403,210404],"evaluation_resets":20,"horizon":40,"cost":"native stage cost theta^2 + .1 omega^2 + .001 u^2, plus same terminal state cost", "arms":["local linear ridge (lambda 0.000001)","physics-feature OLS sin(theta), omega, u; known dt kinematics","analytic source linearization evaluator-only"],"prediction_seeds":[210501,210502,210503,210504],"operating_excursion_abs":[0.3,1.0],"actuator_limit":2.0,"no_swingup":true},
+  "decision":{"headroom_normalized":0.05,"scale_floor":1e-8,"no_go":"no meaningful deployment need or no distinct gap against existing methods","inference":"descriptive paired base-plant means, four independent units; no population significance claim"},
+  "failures":"preserve and count every attempt; finite best found with budget status; no seed replacement; material validity defect stops results until documented code repair",
+  "tolerances":{"identities_rtol":1e-9,"identities_atol":1e-10,"derivative_rtol":1e-5,"derivative_atol":1e-7,"simulator_float32_atol":2e-6},
+  "resources":{"cpu_cap":1800,"routine_allowance":120,"verification_reserve":300,"max_workers":1,"numeric_threads":1,"rss_limit_bytes":2147483648,"numerical_scratch_limit_bytes":134217728},
+  "reserved_namespaces_not_generated":["211xxx","212xxx"]
+}

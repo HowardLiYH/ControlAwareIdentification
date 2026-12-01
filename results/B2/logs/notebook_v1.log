@@ -1,0 +1,5 @@
+{'a_prediction': 1.0, 'a_control': 1.1979901497437937, 'prediction_loss_at_prediction_min': 0.07999999999999996, 'regret_at_prediction_min': 3.9803960396039586, 'regret_at_control_min': 0.07959802994875873, 'prediction_loss_at_control_min': 0.15840019879113965}
+{'a': 1.0, 'actual_cost': 5.726138613861384, 'oracle_cost': 1.7457425742574257, 'regret': 3.980396039603958}
+{'a': 1.1979901497437937, 'actual_cost': 1.8253406042061844, 'oracle_cost': 1.7457425742574257, 'regret': 0.07959802994875864}
+Exact scalar formulas and LQR cost agree.
+

@@ -1,0 +1,211 @@
+{
+  "label": "EXPLORATORY; four independent base plants, correlated conditions averaged within plant",
+  "linear": {
+    "B-Full": {
+      "true_cost": 7.919300922910914,
+      "normalized_regret": 0.0005273160544908823,
+      "heldout_prediction_mse_vector": 0.04225242838504628,
+      "fit_cpu_seconds": 2.6374999999977805e-05,
+      "synthesis_cpu_seconds": 0.0002518333333333793,
+      "max_normalized_regret": 0.0012196263666341147,
+      "nonconverged_fits": 0,
+      "objective_calls": 0
+    },
+    "B-LS": {
+      "true_cost": 7.942020078875802,
+      "normalized_regret": 0.003520803290902768,
+      "heldout_prediction_mse_vector": 0.05084076046286634,
+      "fit_cpu_seconds": 0.0023265416666666955,
+      "synthesis_cpu_seconds": 0.0002554166666667139,
+      "max_normalized_regret": 0.01885617864509038,
+      "nonconverged_fits": 0,
+      "objective_calls": 0
+    },
+    "B-Rollout": {
+      "true_cost": 7.9534582437792025,
+      "normalized_regret": 0.005050886727956587,
+      "heldout_prediction_mse_vector": 0.05238795056828671,
+      "fit_cpu_seconds": 0.00859291666666665,
+      "synthesis_cpu_seconds": 0.00023737499999998876,
+      "max_normalized_regret": 0.030146967502850754,
+      "nonconverged_fits": 0,
+      "objective_calls": 418
+    },
+    "B-TaskAwareRef": {
+      "true_cost": 7.95454097570791,
+      "normalized_regret": 0.005026517811338632,
+      "heldout_prediction_mse_vector": 0.05544088008583704,
+      "fit_cpu_seconds": 0.0024396666666666573,
+      "synthesis_cpu_seconds": 0.0002356249999999662,
+      "max_normalized_regret": 0.02297827268578293,
+      "nonconverged_fits": 0,
+      "objective_calls": 0
+    },
+    "B-DirectTeacher": {
+      "true_cost": 7.919313963307605,
+      "normalized_regret": 0.0005287445476934185,
+      "heldout_prediction_mse_vector": 0.09224187258582373,
+      "fit_cpu_seconds": 0.13835362499999995,
+      "synthesis_cpu_seconds": 0.0002482916666666525,
+      "max_normalized_regret": 0.0012243285779834367,
+      "nonconverged_fits": 24,
+      "objective_calls": 2395
+    },
+    "B-Oracle": {
+      "true_cost": 7.915059890081302,
+      "normalized_regret": 0.0,
+      "heldout_prediction_mse_vector": 0.040468214386357816,
+      "fit_cpu_seconds": 0.0,
+      "synthesis_cpu_seconds": 0.00025804166666670386,
+      "max_normalized_regret": 0.0,
+      "nonconverged_fits": 0,
+      "objective_calls": 0
+    }
+  },
+  "paired_contrasts": {
+    "B-Full": {
+      "plant_effects": [
+        -0.006990711971937122,
+        -0.0027811097012369833,
+        -0.0016917800495283265,
+        -0.0005103472229451067
+      ],
+      "mean_normalized_cost_difference_vs_LS": -0.0029934872364118844,
+      "descriptive_t95": [
+        -0.007483193760666448,
+        0.0014962192878426794
+      ],
+      "favorable_conditions_out_of_24": 17,
+      "max_harm": 0.0003824801393200271,
+      "max_improvement": 0.01868896771354452,
+      "improvements_ge_0p05": 0
+    },
+    "B-Rollout": {
+      "plant_effects": [
+        0.004046772144677169,
+        0.0002847109284055302,
+        0.0019378776794065512,
+        -0.00014902700427397192
+      ],
+      "mean_normalized_cost_difference_vs_LS": 0.0015300834370538196,
+      "descriptive_t95": [
+        -0.0014988719726610296,
+        0.004559038846768669
+      ],
+      "favorable_conditions_out_of_24": 8,
+      "max_harm": 0.011290788857760373,
+      "max_improvement": 0.0002893919830869252,
+      "improvements_ge_0p05": 0
+    },
+    "B-TaskAwareRef": {
+      "plant_effects": [
+        0.0016311093975610454,
+        -3.5094454658389407e-06,
+        0.002757764263298466,
+        0.0016374938663497873
+      ],
+      "mean_normalized_cost_difference_vs_LS": 0.001505714520435865,
+      "descriptive_t95": [
+        -0.00030354543825331353,
+        0.0033149744791250435
+      ],
+      "favorable_conditions_out_of_24": 4,
+      "max_harm": 0.00870103220982207,
+      "max_improvement": 0.0005891598236559279,
+      "improvements_ge_0p05": 0
+    },
+    "B-DirectTeacher": {
+      "plant_effects": [
+        -0.006990427368573406,
+        -0.0027794643599418412,
+        -0.0016897139450815155,
+        -0.0005086292992406322
+      ],
+      "mean_normalized_cost_difference_vs_LS": -0.002992058743209349,
+      "descriptive_t95": [
+        -0.0074829246163480734,
+        0.0014988071299293759
+      ],
+      "favorable_conditions_out_of_24": 17,
+      "max_harm": 0.0003773086794025332,
+      "max_improvement": 0.018688668923931607,
+      "improvements_ge_0p05": 0
+    }
+  },
+  "geometry": {
+    "relative_G_error_mean": 0.0920441957155226,
+    "relative_G_error_max": 0.13751752965543593,
+    "true_gradient_norm_min": 0.06134128841600286,
+    "true_gradient_norm_max": 0.3482461173114214,
+    "negative_true_cost_changes": 107,
+    "perturbation_count": 288,
+    "median_teacher_quadratic_relative_error_by_epsilon": {
+      "0.001": 0.00032481339357519584,
+      "0.01": 0.003161495769279896,
+      "0.05": 0.015013081927483705,
+      "0.2": 0.07206366671437986
+    }
+  },
+  "external": {
+    "local_linear": {
+      "mean_realized_cost": 0.05285533551027895,
+      "max_cost": 0.1606899496642947,
+      "mean_prediction_mse": 2.5136285224582037e-08,
+      "saturation_steps": 30,
+      "excursion_steps": 0,
+      "speed_clip_steps": 0,
+      "max_abs_angle": 0.1424075246160629,
+      "max_abs_speed": 0.33485060930252075,
+      "episode_count": 80,
+      "data_tape_mean_costs": [
+        0.05946488603899393,
+        0.041022801847824406,
+        0.05504202026088456,
+        0.055891633893412965
+      ]
+    },
+    "physics_features": {
+      "mean_realized_cost": 0.052855066166328644,
+      "max_cost": 0.16068946471311576,
+      "mean_prediction_mse": 1.2641073834631723e-16,
+      "saturation_steps": 30,
+      "excursion_steps": 0,
+      "speed_clip_steps": 0,
+      "max_abs_angle": 0.1424075246160629,
+      "max_abs_speed": 0.33604928851127625,
+      "episode_count": 80,
+      "data_tape_mean_costs": [
+        0.05946462581191595,
+        0.04102241063372889,
+        0.05504194022090362,
+        0.05589128799876612
+      ]
+    },
+    "source_linearization": {
+      "mean_realized_cost": 0.05285506615991979,
+      "max_cost": 0.16068946471129641,
+      "mean_prediction_mse": 1.1549553397408646e-07,
+      "saturation_steps": 30,
+      "excursion_steps": 0,
+      "speed_clip_steps": 0,
+      "max_abs_angle": 0.1424075246160629,
+      "max_abs_speed": 0.33604928851127625,
+      "episode_count": 80,
+      "data_tape_mean_costs": [
+        0.05946462581101873,
+        0.041022410625760654,
+        0.05504194020753193,
+        0.055891287995367876
+      ]
+    }
+  },
+  "counts": {
+    "conditions": 12,
+    "cost_conditions": 24,
+    "linear_rows": 144,
+    "independent_linear_plants": 4,
+    "external_episodes_per_method": 80,
+    "reporting_runs": 0
+  },
+  "max_restricted_LS_oracle_headroom": 0.01885617864509038
+}

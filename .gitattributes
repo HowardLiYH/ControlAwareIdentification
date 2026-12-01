@@ -1,0 +1,6 @@
+# Preserve original contract bytes and standard CSV CRLF record endings.
+contracts/*.md -text -whitespace
+*.csv -text whitespace=cr-at-eol
+*.npz binary
+*.png binary
+results/B2/logs/*.log -text -whitespace

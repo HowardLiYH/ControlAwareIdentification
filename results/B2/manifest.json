@@ -1,0 +1,232 @@
+{
+  "B3_candidates_trained": 0,
+  "charged_cpu_seconds": 141.41618899999997,
+  "checksums_sha256": "e9028870df59d8ec93413d855a6c5c1ea56e497eb1d5531a41b6fa607aab5bd5",
+  "config_sha256": {
+    "configs/development.json": "7f7a777c38a72ce308efb2304375188f5741145fd07ecc310454e14fe24b5308",
+    "configs/seed_manifest.json": "f686eddc92277a4a8b34910421e5ccc5f0b1f9a33050ba49c3f388cbe1b4c120"
+  },
+  "data_and_outputs_sha256": {
+    "results/B2/210101_c0p0.json": "04f72fd1e7792e4dcc5cde6fb9082c9a4269c1d3b0a3494ea76a04d12ca26872",
+    "results/B2/210101_c0p08.json": "7faf1f1014bf0f1ad29402296083af1897c29544b1608b97007cd773a2e9e357",
+    "results/B2/210101_c0p08_tapes.npz": "18e15821f6a6c83c990d0607e325425e40b880fa5956da8a533820dcc4dd39f3",
+    "results/B2/210101_c0p0_tapes.npz": "b4a980be949f1362828d361148bba726c93568aa7d5883be7c6375b8fa00db51",
+    "results/B2/210101_c0p2.json": "2739990690b86464050a2706b74c6ed2f1da0fcac8492baaed95187fb78ce8b8",
+    "results/B2/210101_c0p2_tapes.npz": "519cc53a15a2e72a29689133567f39a8fdb0f2e788dbe18840c4a0898a5ce67b",
+    "results/B2/210102_c0p0.json": "29c4f043718da241f05e56a0cc135dbc49623c631a00706b1b657b52eaedd3be",
+    "results/B2/210102_c0p08.json": "862ccaa1cac5ad21fd367d84736b8dace31684cde6057110071efeec94b812f1",
+    "results/B2/210102_c0p08_tapes.npz": "9ebe976951e36525e97994603d6aca2eb56497d05f447308590e52298c00e81f",
+    "results/B2/210102_c0p0_tapes.npz": "df6f4743efd2f8acd64cb7292c33776a05b2df6a2e1dd3d1c5d2f40980db5bbd",
+    "results/B2/210102_c0p2.json": "1e2a99a4043bd40089aa5ba68827576ccb06794a0626105e022a2945d27e101d",
+    "results/B2/210102_c0p2_tapes.npz": "e94048b28aa7ce14dd2d65cd7e97c14d9dc431b0d72a429863f5eb3a07941e02",
+    "results/B2/210103_c0p0.json": "92ce4d65a62746730dee9ad0aa176aeaa5a0e4c139c59a28587dff739f62977e",
+    "results/B2/210103_c0p08.json": "3d7112ed188d010bf41ff3de102ca4bedb12e171bd4cd28f1e4cd8f5727413a4",
+    "results/B2/210103_c0p08_tapes.npz": "988f1c6493c65668e9f4a8f0112c1e9b82742969c0a1fd5f4a7ffc58f1780479",
+    "results/B2/210103_c0p0_tapes.npz": "d343c07c5264a81d0b2f04c5f93e403be203a04db12c9fbca6edeb4121ec321b",
+    "results/B2/210103_c0p2.json": "0f85c2751f4b7fdfbbf9ddfe699a807f4b5c6328853ce76a2507b96796164a98",
+    "results/B2/210103_c0p2_tapes.npz": "554b50a62378e64773adb6975f20b5a321eefb30760031d3399fb2d08d7c27f5",
+    "results/B2/210104_c0p0.json": "d56e0bb1b167962c866201b11453e9e75e8a41f6d7da0d27a48ba122195c418c",
+    "results/B2/210104_c0p08.json": "a9695773c6c17a91c4f0ff3f1498e37fc73f44a8a4c419e921d82276cbf69455",
+    "results/B2/210104_c0p08_tapes.npz": "5c04a789ed6d91422a97ec78c9b150cd8dfb15541fc5053e1617d981de468dc8",
+    "results/B2/210104_c0p0_tapes.npz": "544682caa7016187e23e00b8ce75ad84301b217ef2773d9a1723304fc19c0db1",
+    "results/B2/210104_c0p2.json": "c0c5f2eacd2067868035af73f35a56ab40070f2990b2f36d5ae9ec583bbe2b83",
+    "results/B2/210104_c0p2_tapes.npz": "23af3e8288d1c40401772e9c5030e2389e29dbc28b117922a59c963c19816eec",
+    "results/B2/figures/analytic_fixture.png": "911c3e61b8523f3acf45a928124fbaa1bc75c3d08fbe777f4351bf1f43c07aa1",
+    "results/B2/figures/baseline_costs.png": "66d26071ad7093c628a52f813c9ba1be87c586a333725485f1cbf298f0a1d852",
+    "results/B2/figures/geometry.png": "1d3704172235eb54a33ec59d7fa37726de58808464a55a3aee9e68f546165997",
+    "results/B2/figures/model_distance.png": "b2fb99b02e60782259a15d06fb6cf6c56dcfc4c32b39de67b3316a114a97a715",
+    "results/B2/figures/pendulum.png": "ce13ebc06e679a59a44440abfe2ce9da0ba98471697408f4bb08cf79aada7d5c",
+    "results/B2/geometry_perturbations.csv": "5a737dd9086d89b7d473f5cff61efdc60a8cdc4ad37b4ef91fdb9ca1e09b8fe3",
+    "results/B2/logs/analysis_v1.log": "6816226207ba1024954592514996093eda4663924a1dc27df2ca3371d1542cc6",
+    "results/B2/logs/analysis_v2.log": "e1d9a719bc793ad260dedf65ba34598ba4e4ece308b7a0c4b923108adbba347d",
+    "results/B2/logs/final_artifact_audit.log": "f8589a2b90ae62db60e746eb8ad33ca9f017972bbf4e19c3888f53f4c10c4eb5",
+    "results/B2/logs/fixtures_v1.log": "051ec73a1d62264443921789b62e11442d0ae2cf9c6ee2a9b924f02402e95e0f",
+    "results/B2/logs/linear_matrix_v1.log": "06adce41c901343d3af5854d2bb180e05808c4030565eafce6624676fdc79ecf",
+    "results/B2/logs/notebook_v1.log": "621f9b1782f58823b3267b56e95a7212c73bebf5719e0c1fa1504a29f136b645",
+    "results/B2/logs/pendulum_v1.log": "f9596b430203478de88aa57b721b8c900ad68a0a67fcc8eda48ea4e520e08ff6",
+    "results/B2/logs/preflight_v1.log": "3c85535684a64eec1240a5cc997374eb0f2193258fcf4fa2ac7a02df829651a9",
+    "results/B2/logs/reconstruct_v1.log": "acd1a99b8cd2c1ce1c39a1b5fdb8cb538089b3a673bcf23b5026e8f6413a0bbd",
+    "results/B2/logs/reconstruct_v2.log": "a6120478f529518b2694b13dcc7d470e5b28c2a88bbaf85baee0a26f186b3fe5",
+    "results/B2/pendulum.json": "4514b38c8bbdcacb8c3827b4e5de775b69ddc1f95deb42967c833f0a2970d2ab",
+    "results/B2/pendulum_raw.csv": "1e8986d61d1af6cee7bdb44967ba60fdd68e83ed528cc2302416c384476f22bb",
+    "results/B2/pendulum_tapes.npz": "26e02be609200c441c33e9d7222a541cdd899838a50486b0d8af928d11f0b938",
+    "results/B2/preflight.json": "63d6611e8afe8da833d24b881b3f58ac10a6d5367dc5ed4d7070f9a9e8e3f223",
+    "results/B2/raw.csv": "af34f0722c463c7256bb5e4fdb81acf305e1fb501b8b056c376d6c40e990ceb0",
+    "results/B2/resource_ledger.jsonl": "c01774f8dc841303b1a89333e07b56310074bd5cb52cb0e588f737c4969abdbf",
+    "results/B2/summary.json": "e1d9a719bc793ad260dedf65ba34598ba4e4ece308b7a0c4b923108adbba347d",
+    "results/B2/verification.json": "a6120478f529518b2694b13dcc7d470e5b28c2a88bbaf85baee0a26f186b3fe5"
+  },
+  "date": "2026-12-01",
+  "dependencies": {
+    "attrs": {
+      "name": "attrs",
+      "version": "25.4.0"
+    },
+    "cloudpickle": {
+      "name": "cloudpickle",
+      "version": "3.1.3"
+    },
+    "contourpy": {
+      "name": "contourpy",
+      "version": "1.3.3"
+    },
+    "cycler": {
+      "name": "cycler",
+      "version": "0.12.1"
+    },
+    "farama-notifications": {
+      "name": "Farama-Notifications",
+      "version": "0.0.6"
+    },
+    "fastjsonschema": {
+      "name": "fastjsonschema",
+      "version": "2.22.2"
+    },
+    "fonttools": {
+      "name": "fonttools",
+      "version": "4.61.1"
+    },
+    "gymnasium": {
+      "name": "gymnasium",
+      "version": "1.2.3"
+    },
+    "iniconfig": {
+      "name": "iniconfig",
+      "version": "2.3.1"
+    },
+    "jsonschema": {
+      "name": "jsonschema",
+      "version": "4.26.0"
+    },
+    "jsonschema-specifications": {
+      "name": "jsonschema-specifications",
+      "version": "2025.9.1"
+    },
+    "jupyter_core": {
+      "name": "jupyter_core",
+      "version": "5.9.1"
+    },
+    "kiwisolver": {
+      "name": "kiwisolver",
+      "version": "1.4.9"
+    },
+    "matplotlib": {
+      "name": "matplotlib",
+      "version": "3.10.8"
+    },
+    "nbformat": {
+      "name": "nbformat",
+      "version": "5.11.1"
+    },
+    "numpy": {
+      "name": "numpy",
+      "version": "2.4.0"
+    },
+    "packaging": {
+      "name": "packaging",
+      "version": "25.0"
+    },
+    "pillow": {
+      "name": "pillow",
+      "version": "12.1.0"
+    },
+    "platformdirs": {
+      "name": "platformdirs",
+      "version": "4.5.1"
+    },
+    "pluggy": {
+      "name": "pluggy",
+      "version": "1.7.0"
+    },
+    "pyparsing": {
+      "name": "pyparsing",
+      "version": "3.3.1"
+    },
+    "pytest": {
+      "name": "pytest",
+      "version": "8.3.5"
+    },
+    "python-dateutil": {
+      "name": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    "referencing": {
+      "name": "referencing",
+      "version": "0.37.0"
+    },
+    "rpds-py": {
+      "name": "rpds-py",
+      "version": "0.30.0"
+    },
+    "scipy": {
+      "name": "scipy",
+      "version": "1.16.3"
+    },
+    "six": {
+      "name": "six",
+      "version": "1.17.0"
+    },
+    "traitlets": {
+      "name": "traitlets",
+      "version": "5.16.1"
+    },
+    "typing_extensions": {
+      "name": "typing_extensions",
+      "version": "4.15.0"
+    }
+  },
+  "external_code_copied": false,
+  "git_commit_reference": "The containing Git commit identifies the final package; omitted here to avoid self-reference",
+  "input_contract_sha256": {
+    "contracts/00_RESEARCH_LIFECYCLE.md": "861f1afd042f71d0cee140a4e6f9664695bb76f079d5d0e64f057b45ab6abd8f",
+    "contracts/02_OPTION_B_IMPLEMENTATION.md": "213dfa2e5e01c2ac3c01a53178b80ebb7aebc794536b357651ea0692b5644ee1",
+    "contracts/PROMPT_B.md": "9a6bdfd9094b20f7c4a5418b8b27e929d438db5bf28d3e91d77117dbeb365e24",
+    "contracts/README_START_HERE.md": "8a1504785ad385f7d7a864b2ae5240af23532492f88ebf98842e54f00d555b1b"
+  },
+  "label": "completed exploratory package; content hashes, not external preregistration",
+  "log_sanitization": "Only absolute local project prefix replaced with <PROJECT_ROOT>; failure content and CPU records preserved",
+  "machine": "arm64",
+  "numerical_backend": {
+    "blas": {
+      "name": "accelerate",
+      "openblas configuration": "unknown",
+      "version": "unknown"
+    },
+    "lapack": {
+      "name": "accelerate",
+      "openblas configuration": "unknown",
+      "version": "unknown"
+    }
+  },
+  "paper_sources": "research/prior_art.md; retrieved via browser, not locally hashed",
+  "peak_rss_bytes": 144113664,
+  "platform": "macOS-15.3.1-arm64-arm-64bit",
+  "python": "3.11.1 (v3.11.1:a7a450f84a, Dec  6 2022, 15:24:06) [Clang 13.0.0 (clang-1300.0.29.30)]",
+  "raw_data_license": "locally generated synthetic/simulator observations; no third-party private data",
+  "reporting_runs_executed": 0,
+  "routine_allowance_seconds": 120,
+  "simulator": {
+    "distribution": "gymnasium",
+    "license": "MIT",
+    "module_sha256": "ff7149cbcd2e1d196bced43f664b1dde0ea3580c8144ed0393bda3dcc0d554b9",
+    "source_url": "https://github.com/Farama-Foundation/Gymnasium/blob/v1.2.3/gymnasium/envs/classic_control/pendulum.py",
+    "version": "1.2.3"
+  },
+  "source_sha256": {
+    "scripts/analyze.py": "de09df5eb0035a82fc98ce49e6280bdae59dcce7b530c41bed3203984ccf2979",
+    "scripts/archive/verify_results_v1.py": "481ba2565bbde5507c9563fbec738d797f10458033a92e5bbe15f4dd3208e832",
+    "scripts/charge.py": "826977102c38194412b40d004cbbbc4c5c1e4b515426108ff705c7dd245fce4a",
+    "scripts/final_audit.py": "1f4a5076909c9bc8a1d1ec7e12746b124116c5816503714fedb5711b3c30dcf8",
+    "scripts/make_notebook.py": "d0a4d3bc8b43842f4d2bb62c6a94f2d780cc08223a77604ea165dd2be0bbf1f7",
+    "scripts/package.py": "ceb965ad240f5277fce353aa05923a280a5be188c6bdf6a4f383d1891fc09871",
+    "scripts/prepare_reproduction.py": "7853ffc710dfd75f2460d61630e6868f480ed0ff97708cc15cb41dbc86ab2fa1",
+    "scripts/verify_results.py": "be538a02c8819e1c07df89365dfd62c6b15a2453ca84274f5a2b7e274355f975",
+    "src/cai/__init__.py": "c6245293aa4a28dfba01053cd19a5271771d4ebb142788c4113c782a4f53d4b5",
+    "src/cai/data.py": "c99371572412cb0c0cf5f7b8ab66cf71ae0f9b0d6775a9903fb908c584cd90c0",
+    "src/cai/fit.py": "960f6e61b29d8573bf782f0649dc211056445db835a11a95ff89ebd60ce06d7d",
+    "src/cai/numerics.py": "a64cc776e72d75b231e0af55b4743d8a00057a8de62a0f8c37154f7bcda918e4",
+    "src/cai/pendulum.py": "38793334f5847698f922a0dbbd3511254db70640fb99cc68ccad46d55395de0d",
+    "src/cai/runner.py": "289cf6ea3c00621d2eb97ccf00d9cb40f70eb3be92d9b7224cd28f963b70e56f",
+    "tests/test_fixtures.py": "cf33814b79bf5bdc81ae060cd653fcefb9e9e6c6192633bedcc0850e194a0220"
+  }
+}

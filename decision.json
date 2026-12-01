@@ -1,0 +1,188 @@
+{
+  "B3_candidates_trained": 0,
+  "candidate_needed": "NO",
+  "claims_not_supported": [
+    "novel algorithm",
+    "B3 superiority",
+    "global direct optimization",
+    "uniform finite-data guarantee",
+    "actual deployment memory reduction",
+    "confirmatory effect",
+    "broad physical transfer"
+  ],
+  "claims_supported": [
+    "constructed prediction-control mismatch",
+    "insufficient .05 normalized headroom in fixed suite",
+    "full classical model feasible",
+    "local teacher geometry is not true geometry at estimated anchor",
+    "simple physical references suffice in near-upright development"
+  ],
+  "closest_prior_art": [
+    {
+      "exact_overlap": "model-task Hessian and local approximation",
+      "remaining_gap": "restricted-class finite-data uniform analysis not established as novel",
+      "source": "https://proceedings.mlr.press/v139/wagenmaker21a.html"
+    },
+    {
+      "exact_overlap": "value-gradient weighted model loss",
+      "remaining_gap": "our fixed-LQR-teacher adaptation is not a new method claim",
+      "source": "https://arxiv.org/abs/2204.01464v2"
+    },
+    {
+      "exact_overlap": "direct model-induced control objectives under misspecification",
+      "remaining_gap": "no meaningful application restriction identified",
+      "source": "https://cdn.aaai.org/ojs/20758/20758-13-24771-1-2-20220628.pdf"
+    }
+  ],
+  "current_question": "Under a fixed restricted dynamics class, when does prediction-optimal fitting differ materially from control-oriented fitting, and does estimated task geometry explain it?",
+  "external_development_check": {
+    "finding_or_blocker": {
+      "local_linear": {
+        "data_tape_mean_costs": [
+          0.05946488603899393,
+          0.041022801847824406,
+          0.05504202026088456,
+          0.055891633893412965
+        ],
+        "episode_count": 80,
+        "excursion_steps": 0,
+        "max_abs_angle": 0.1424075246160629,
+        "max_abs_speed": 0.33485060930252075,
+        "max_cost": 0.1606899496642947,
+        "mean_prediction_mse": 2.5136285224582037e-08,
+        "mean_realized_cost": 0.05285533551027895,
+        "saturation_steps": 30,
+        "speed_clip_steps": 0
+      },
+      "physics_features": {
+        "data_tape_mean_costs": [
+          0.05946462581191595,
+          0.04102241063372889,
+          0.05504194022090362,
+          0.05589128799876612
+        ],
+        "episode_count": 80,
+        "excursion_steps": 0,
+        "max_abs_angle": 0.1424075246160629,
+        "max_abs_speed": 0.33604928851127625,
+        "max_cost": 0.16068946471311576,
+        "mean_prediction_mse": 1.2641073834631723e-16,
+        "mean_realized_cost": 0.052855066166328644,
+        "saturation_steps": 30,
+        "speed_clip_steps": 0
+      },
+      "source_linearization": {
+        "data_tape_mean_costs": [
+          0.05946462581101873,
+          0.041022410625760654,
+          0.05504194020753193,
+          0.055891287995367876
+        ],
+        "episode_count": 80,
+        "excursion_steps": 0,
+        "max_abs_angle": 0.1424075246160629,
+        "max_abs_speed": 0.33604928851127625,
+        "max_cost": 0.16068946471129641,
+        "mean_prediction_mse": 1.1549553397408646e-07,
+        "mean_realized_cost": 0.05285506615991979,
+        "saturation_steps": 30,
+        "speed_clip_steps": 0
+      }
+    },
+    "limitations": "near-upright g=10 only; no global nonlinear optimum or safety guarantee",
+    "source_and_version": "Gymnasium 1.2.3 Pendulum-v1",
+    "source_sha256": "ff7149cbcd2e1d196bced43f664b1dde0ea3580c8144ed0393bda3dcc0d554b9",
+    "status": "COMPLETE"
+  },
+  "hypothesis_status": "MIXED",
+  "mathematics": {
+    "established": "prior model-task geometry, value-aware losses and LQR foundations",
+    "open_proof_obligation": "uniform finite-data teacher/surrogate error and certified optimizer error; no novelty established",
+    "verified_derivations": "weight invariance, tied counterexample, projection and ridge parity, performance identity, Riccati derivative, local Hessian, rollout cross terms"
+  },
+  "next_single_hypothesis_and_gate": "Only inactive theory/application review in protocols/B4_review_only.md; no additional execution authorized",
+  "nontrivial_problem_exists": "NO",
+  "nontrivial_problem_scope": "no meaningful practical gap under this declared deployment contract; existential mathematical mismatch does exist",
+  "project": "B",
+  "publication_destination": "https://github.com/HowardLiYH/ControlAwareIdentification",
+  "recommendation": "STOP",
+  "reporting_runs_executed": 0,
+  "resources": {
+    "aggregate_other_projects": "not observable; no aggregate claim",
+    "cap": 1800,
+    "cpu_charged": 141.41618899999997,
+    "cpu_measured_children": 21.416188999999974,
+    "memory_accounting": "research/resources.md",
+    "numerical_threads": 1,
+    "peak_rss": 144113664,
+    "remaining": 1658.583811,
+    "routine_allowance": 120,
+    "scientific_workers": 1,
+    "verification_reserve_remaining_at_stop": 300
+  },
+  "source_and_reproduction_paths": [
+    "research/REPORT.md",
+    "research/mathematics.ipynb",
+    "research/prior_art.md",
+    "research/reproducibility.md",
+    "results/B2/manifest.json"
+  ],
+  "stage": "B0-B2",
+  "status": "COMPLETE",
+  "strongest_baseline": {
+    "limitations": "four development base plants; fixed ridge; no population superiority claim",
+    "method": "B-Full",
+    "outcome": {
+      "fit_cpu_seconds": 2.6374999999977805e-05,
+      "heldout_prediction_mse_vector": 0.04225242838504628,
+      "max_normalized_regret": 0.0012196263666341147,
+      "nonconverged_fits": 0,
+      "normalized_regret": 0.0005273160544908823,
+      "objective_calls": 0,
+      "synthesis_cpu_seconds": 0.0002518333333333793,
+      "true_cost": 7.919300922910914
+    },
+    "resource_use": "24 coefficients; actual model 192 bytes, gains 1280 bytes; no justified deployment constraint excludes it"
+  },
+  "verification": {
+    "artifacts": [
+      "results/B2/logs",
+      "results/B2/verification.json",
+      "tests/test_fixtures.py"
+    ],
+    "failures": [
+      "initial package-install sandbox DNS failure, recovered",
+      "reconstruct_v1 exact replay failed because verifier changed array memory order; preserved and repaired"
+    ],
+    "passed": {
+      "actual_dense_model_array_bytes_unique": [
+        192
+      ],
+      "actual_deployment_reduction_implemented": false,
+      "data_arrays_numeric_bytes": 26240,
+      "deterministic_replay_all_arms": "bitwise identical",
+      "evaluator_mutation_replay": "bitwise identical; learner API excludes true/heldout arrays; API isolation, not OS security",
+      "external_rows_reconstructed": 240,
+      "limitations": [
+        "memory profile is one representative fit; includes tracked NumPy/Python allocations, not all native scratch",
+        "process RSS separately measured by resource wrapper",
+        "no checkpoint continuation relevant: offline fits have no persistent online state",
+        "statistical intervals are descriptive with N=4; no significance gate"
+      ],
+      "linear_rows_reconstructed": 144,
+      "max_external_absolute_cost_error_from_float32_observations": 7.366354387583485e-09,
+      "max_linear_absolute_cost_error": 7.105427357601002e-15,
+      "optimizer_start_statuses": {
+        "B-DirectTeacher: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 1,
+        "B-DirectTeacher: objective_call_cap": 47,
+        "B-Rollout: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL": 10,
+        "B-Rollout: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 14
+      },
+      "packed_restricted_coefficients_bytes": 128,
+      "profile_cpu_seconds": 0.8452559999999999,
+      "profile_tracemalloc_peak_bytes": 1876525,
+      "reporting_runs": 0,
+      "status": "PASS implementation verification; no scientific superiority gate implied"
+    }
+  }
+}

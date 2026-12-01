@@ -1,0 +1,30 @@
+{
+  "status": "PASS implementation verification; no scientific superiority gate implied",
+  "linear_rows_reconstructed": 144,
+  "max_linear_absolute_cost_error": 7.105427357601002e-15,
+  "external_rows_reconstructed": 240,
+  "max_external_absolute_cost_error_from_float32_observations": 7.366354387583485e-09,
+  "optimizer_start_statuses": {
+    "B-Rollout: CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL": 10,
+    "B-DirectTeacher: objective_call_cap": 47,
+    "B-Rollout: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 14,
+    "B-DirectTeacher: CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH": 1
+  },
+  "deterministic_replay_all_arms": "bitwise identical",
+  "evaluator_mutation_replay": "bitwise identical; learner API excludes true/heldout arrays; API isolation, not OS security",
+  "profile_tracemalloc_peak_bytes": 1876525,
+  "profile_cpu_seconds": 0.8452559999999999,
+  "actual_dense_model_array_bytes_unique": [
+    192
+  ],
+  "packed_restricted_coefficients_bytes": 128,
+  "actual_deployment_reduction_implemented": false,
+  "data_arrays_numeric_bytes": 26240,
+  "reporting_runs": 0,
+  "limitations": [
+    "memory profile is one representative fit; includes tracked NumPy/Python allocations, not all native scratch",
+    "process RSS separately measured by resource wrapper",
+    "no checkpoint continuation relevant: offline fits have no persistent online state",
+    "statistical intervals are descriptive with N=4; no significance gate"
+  ]
+}

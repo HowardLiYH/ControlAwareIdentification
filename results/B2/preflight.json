@@ -1,0 +1,8 @@
+{
+  "first_condition_cpu": 0.595672,
+  "charged_before_process": 120.906671,
+  "conservative_bound": 614.607127,
+  "cap": 1800,
+  "passed": true,
+  "comparison_results_not_printed": true
+}

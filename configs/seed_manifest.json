@@ -1,0 +1,52 @@
+{
+  "external_control": [
+    210401,
+    210402,
+    210403,
+    210404
+  ],
+  "external_episode_mapping": "data/evaluation seed * 100 + episode index",
+  "external_prediction": [
+    210501,
+    210502,
+    210503,
+    210504
+  ],
+  "external_source_checks": [
+    210601,
+    210602
+  ],
+  "external_train": [
+    210301,
+    210302,
+    210303,
+    210304
+  ],
+  "fixture_seeds": [
+    210001,
+    210002,
+    210003,
+    210004,
+    210005,
+    210006,
+    210007,
+    210008
+  ],
+  "label": "development only, specified by development.json before fitting",
+  "linear_base_seeds": [
+    210101,
+    210102,
+    210103,
+    210104
+  ],
+  "linear_domains": {
+    "geometry": 3,
+    "heldout_prediction": 2,
+    "plant": 0,
+    "train": 1
+  },
+  "reserved_not_generated": [
+    "211xxx",
+    "212xxx"
+  ]
+}
