@@ -1,0 +1,12 @@
+Repository: https://github.com/HowardLiYH/ControlAwareIdentification
+Visibility: PUBLIC, explicitly authorized by user.
+Initial gh repo create --public --source . --remote origin --push:
+  Repository created; push failed: RPC failed; HTTP 400 curl 22.
+  send-pack: unexpected disconnect while reading sideband packet.
+Read-only remote check: repository public, no branch yet.
+Retry with per-command http.version=HTTP/1.1 and http.postBuffer=52428800:
+  Success: codex/b0-b2-feasibility pushed and tracking origin.
+GitHub connector GET git/ref/heads/codex/b0-b2-feasibility:
+  Verified evidence commit c71614d7c91ee506f850c945f5d367156ff42c15.
+Final metadata commit is identified by the containing Git commit and handoff.
+No additional scientific work was executed during publication.

@@ -10,7 +10,7 @@
 - [x] Maintained Pendulum development check; 240 episodes and pinned source parity.
 - [x] Independent reconstruction of results, resources, and claim limits; failed verifier retained and repaired.
 - [x] Final README, decision, raw evidence, figures and provenance; STOP recommendation.
-- [ ] Publish exact commit, verify remote, stop for review.
+- [x] Publish complete package to authorized public repository and verify remote; stopped for scientific review.
 
 B3 candidate training: NOT AUTHORIZED. B4 reporting: NOT AUTHORIZED.
 

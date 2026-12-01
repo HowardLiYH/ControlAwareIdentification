@@ -1,7 +1,7 @@
 {
   "B3_candidates_trained": 0,
   "charged_cpu_seconds": 141.41618899999997,
-  "checksums_sha256": "e9028870df59d8ec93413d855a6c5c1ea56e497eb1d5531a41b6fa607aab5bd5",
+  "checksums_sha256": "5597199910b92d9f838241f30829fb5bbbab91caec23f5e87d00ba85188d63e9",
   "config_sha256": {
     "configs/development.json": "7f7a777c38a72ce308efb2304375188f5741145fd07ecc310454e14fe24b5308",
     "configs/seed_manifest.json": "f686eddc92277a4a8b34910421e5ccc5f0b1f9a33050ba49c3f388cbe1b4c120"
@@ -45,6 +45,7 @@
     "results/B2/logs/notebook_v1.log": "621f9b1782f58823b3267b56e95a7212c73bebf5719e0c1fa1504a29f136b645",
     "results/B2/logs/pendulum_v1.log": "f9596b430203478de88aa57b721b8c900ad68a0a67fcc8eda48ea4e520e08ff6",
     "results/B2/logs/preflight_v1.log": "3c85535684a64eec1240a5cc997374eb0f2193258fcf4fa2ac7a02df829651a9",
+    "results/B2/logs/publication.log": "0fc8e2b48b51184e2bcafef46a019079376c0b6f1a69043fea300ee0f5b9e705",
     "results/B2/logs/reconstruct_v1.log": "acd1a99b8cd2c1ce1c39a1b5fdb8cb538089b3a673bcf23b5026e8f6413a0bbd",
     "results/B2/logs/reconstruct_v2.log": "a6120478f529518b2694b13dcc7d470e5b28c2a88bbaf85baee0a26f186b3fe5",
     "results/B2/pendulum.json": "4514b38c8bbdcacb8c3827b4e5de775b69ddc1f95deb42967c833f0a2970d2ab",
